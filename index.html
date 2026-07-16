@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MathAI Control</title>
+  <meta name="description" content="ЖИ ұсынған математикалық шешімдерді тексеруге арналған платформа">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['\\(', '\\)'], ['$', '$']] },
+      svg: { fontCache: 'global' }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <div class="logo-wrap">
+      <div class="logo-icon">∑</div>
+      <div>
+        <div class="logo-title">MathAI Control</div>
+        <div class="logo-subtitle">Smart Math Lab</div>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <button class="nav-item active" data-page="home">
+        <span class="nav-icon">⌂</span><span>Басты бет</span>
+      </button>
+      <button class="nav-item" data-page="checker">
+        <span class="nav-icon">✓</span><span>ЖИ жауабын тексеру</span>
+      </button>
+      <button class="nav-item" data-page="tasks">
+        <span class="nav-icon">▤</span><span>Тапсырмалар</span>
+      </button>
+      <button class="nav-item" data-page="history">
+        <span class="nav-icon">◷</span><span>Тексеру тарихы</span>
+      </button>
+      <button class="nav-item" data-page="guide">
+        <span class="nav-icon">?</span><span>Нұсқаулық</span>
+      </button>
+      <button class="nav-item" data-page="about">
+        <span class="nav-icon">i</span><span>Жоба туралы</span>
+      </button>
+    </nav>
+
+    <div class="sidebar-card">
+      <div class="sidebar-card-title">Мақсат</div>
+      <p>Жасанды интеллект ұсынған математикалық шешімдердегі қателерді анықтап, әр қадамды дәлелмен тексеру.</p>
+    </div>
+  </aside>
+
+  <div class="main-area">
+    <header class="topbar">
+      <button class="mobile-menu" id="menuBtn">☰</button>
+      <div>
+        <h1 id="pageTitle">Басты бет</h1>
+        <p id="pageSubtitle">Математикалық шешімді тексерудің жаңа тәсілі</p>
+      </div>
+      <div class="profile">
+        <button class="icon-btn" id="themeBtn">◐</button>
+        <div class="avatar">A</div>
+        <div class="profile-text">
+          <b>Оқушы</b>
+          <span>10-сынып</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="content">
+      <!-- HOME -->
+      <section class="page active" id="page-home">
+        <div class="hero-card">
+          <div>
+            <span class="badge">Ғылыми жоба өнімі</span>
+            <h2>ЖИ жауабын тексер,<br><span>математикалық ойлауды дамыт</span></h2>
+            <p>MathAI Control оқушыларға жасанды интеллект ұсынған шешімдегі формула, таңба және есептеу қателерін кезең-кезеңімен анықтауға көмектеседі.</p>
+            <div class="hero-actions">
+              <button class="btn primary" data-open="checker">Тексеруді бастау</button>
+              <button class="btn secondary" data-open="tasks">Тапсырмаларды көру</button>
+            </div>
+          </div>
+          <div class="hero-score">
+            <div class="score-circle">
+              <span>82%</span>
+              <small>тәжірибе нәтижесі</small>
+            </div>
+            <p>Платформа қолданылғаннан кейін дұрыс жауаптардың үлесі 56%-дан 82%-ға өсті.</p>
+          </div>
+        </div>
+
+        <div class="metrics">
+          <div class="metric-card"><span>5</span><p>Тексеру қадамы</p></div>
+          <div class="metric-card"><span>10</span><p>Интерактивті есеп</p></div>
+          <div class="metric-card"><span>3</span><p>Негізгі модуль</p></div>
+          <div class="metric-card"><span>20</span><p>Тәжірибеге қатысушы</p></div>
+        </div>
+
+        <div class="section-title">
+          <div><h3>Платформа мүмкіндіктері</h3><p>ЖИ шешімін тексерудің толық циклі</p></div>
+        </div>
+        <div class="feature-grid">
+          <article class="feature">
+            <div class="feature-icon blue">✓</div>
+            <h4>Қатені анықтау</h4>
+            <p>Формула, таңба, есептеу және қорытынды қателерін табу.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon green">5</div>
+            <h4>5 қадамдық тексеру</h4>
+            <p>Есеп шартынан соңғы жауапқа дейін жүйелі бақылау.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon violet">✦</div>
+            <h4>Ақылды промпт</h4>
+            <p>ЖИ-ге дұрыс сұрақ қойып, түсінікті жауап алу.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- CHECKER -->
+      <section class="page" id="page-checker">
+        <div class="checker-layout">
+          <div class="left-column">
+            <div class="card">
+              <div class="card-head">
+                <div><span class="eyebrow">ЕСЕП ШАРТЫ</span><h3 id="problemTitle">Квадрат теңдеуді шешіңіз</h3></div>
+                <span class="level-pill" id="levelPill">Орта деңгей</span>
+              </div>
+              <div class="problem-box" id="problemBox">\(x^2-5x+6=0\)</div>
+            </div>
+
+            <div class="card">
+              <div class="card-head">
+                <div><span class="eyebrow">ЖИ ҰСЫНҒАН ШЕШІМ</span><h3>Шешу қадамдары</h3></div>
+              </div>
+              <div class="solution-list" id="solutionList"></div>
+            </div>
+
+            <div class="warning-card" id="hintCard">
+              <b>Кеңес</b>
+              <p>Әр қадамдағы формула мен таңбаларды мұқият тексеріңіз.</p>
+            </div>
+
+            <div class="action-row">
+              <button class="btn secondary" id="newTaskBtn">↻ Жаңа есеп</button>
+              <button class="btn primary" id="startCheckBtn">Тексеруді бастау →</button>
+            </div>
+          </div>
+
+          <div class="right-column">
+            <div class="card sticky-card">
+              <div class="card-head">
+                <div><span class="eyebrow">ТЕКСЕРУ АЛГОРИТМІ</span><h3>Шешімді кезең-кезеңімен тексеру</h3></div>
+              </div>
+              <div class="check-steps" id="checkSteps"></div>
+
+              <div class="result-card hidden" id="resultCard">
+                <div class="result-title">Дұрыс шешім</div>
+                <div id="correctSolution"></div>
+              </div>
+
+              <div class="tip-card hidden" id="tipCard">
+                <b>Кеңес</b>
+                <p id="tipText"></p>
+              </div>
+
+              <button class="btn primary full hidden" id="nextTaskBtn">Келесі тапсырма</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TASKS -->
+      <section class="page" id="page-tasks">
+        <div class="section-title">
+          <div><h3>Интерактивті тапсырмалар</h3><p>10-сынып бағдарламасына сәйкес тақырыптар</p></div>
+          <span class="progress-pill"><b id="completedCount">0</b>/10 орындалды</span>
+        </div>
+        <div class="task-grid" id="taskGrid"></div>
+      </section>
+
+      <!-- HISTORY -->
+      <section class="page" id="page-history">
+        <div class="section-title">
+          <div><h3>Тексеру тарихы</h3><p>Соңғы орындалған тапсырмалар</p></div>
+          <button class="btn secondary small" id="clearHistory">Тарихты тазалау</button>
+        </div>
+        <div class="card">
+          <div class="history-list" id="historyList"></div>
+        </div>
+      </section>
+
+      <!-- GUIDE -->
+      <section class="page" id="page-guide">
+        <div class="guide-hero">
+          <span class="badge">5 қадамдық алгоритм</span>
+          <h2>ЖИ шешімін қалай дұрыс тексеруге болады?</h2>
+          <p>Бұл алгоритмді кез келген математикалық есепке қолдануға болады.</p>
+        </div>
+        <div class="guide-grid">
+          <div class="guide-step"><span>1</span><div><h4>Есеп шартын түсіну</h4><p>Берілгендер мен табу керек шаманы анықтаңыз.</p></div></div>
+          <div class="guide-step"><span>2</span><div><h4>Формуланы тексеру</h4><p>ЖИ дұрыс формула немесе теорема қолданды ма?</p></div></div>
+          <div class="guide-step"><span>3</span><div><h4>Сандар мен таңбалар</h4><p>Сандар формулаға дұрыс қойылды ма, таңбалар сақталды ма?</p></div></div>
+          <div class="guide-step"><span>4</span><div><h4>Есептеу қадамдары</h4><p>Әр арифметикалық амал мен түрлендіруді тексеріңіз.</p></div></div>
+          <div class="guide-step"><span>5</span><div><h4>Жауапты дәлелдеу</h4><p>Жауапты орнына қою, кері амал немесе басқа әдіспен тексеріңіз.</p></div></div>
+        </div>
+
+        <div class="card prompt-card">
+          <div>
+            <span class="eyebrow">АҚЫЛДЫ ПРОМПТ ГЕНЕРАТОРЫ</span>
+            <h3>ЖИ-ге дұрыс сұрақ қойыңыз</h3>
+          </div>
+          <div class="prompt-controls">
+            <select id="promptTopic">
+              <option>квадрат теңдеу</option>
+              <option>функция</option>
+              <option>арифметикалық прогрессия</option>
+              <option>тригонометриялық есеп</option>
+              <option>координаталық геометрия</option>
+            </select>
+            <button class="btn primary" id="makePrompt">Промпт құрастыру</button>
+          </div>
+          <div class="prompt-result" id="promptResult">Тақырыпты таңдап, батырманы басыңыз.</div>
+          <button class="copy-btn" id="copyPrompt">Мәтінді көшіру</button>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section class="page" id="page-about">
+        <div class="about-grid">
+          <div class="card">
+            <span class="badge">Жоба авторы</span>
+            <h2>Жасанды интеллект дәуіріндегі математиканың болашағы</h2>
+            <p><b>Орындаған:</b> Арысбекұлы Абзал</p>
+            <p><b>Жетекшісі:</b> Алиханова Айжан</p>
+            <p><b>Мектеп:</b> Ж. Махамбетов атындағы №43 орта мектеп</p>
+            <p><b>Сынып:</b> 10-сынып</p>
+          </div>
+          <div class="card">
+            <span class="eyebrow">ПЛАТФОРМА МАҚСАТЫ</span>
+            <h3>Неге MathAI Control?</h3>
+            <p>Платформа дайын жауапты бермейді. Ол оқушыға ЖИ ұсынған шешімді тексеруді, қате қадамды табуды және дұрыс шешімді дәлелдеуді үйретеді.</p>
+            <div class="about-points">
+              <span>✓ Сыни ойлау</span>
+              <span>✓ Математикалық дәлел</span>
+              <span>✓ Жауапты ЖИ қолдану</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
